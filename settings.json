@@ -1,11 +1,10 @@
 {
+  "probabilities": { "chakra": 0.07, "tricolor": 0.18 },
+  "prizeCounts": { "chakra": 5, "tricolor": 15 },
+  "prizeLeft": { "chakra": 5, "tricolor": 15 },
   "messages": {
     "chakra": "Congratulations! You found the Chakra and won the Grand Prize!",
     "tricolor": "Awesome! You collected all three colors. You win a Special Gift!",
     "tryagain": "Try again! You didn't find the Chakra or all three colors."
-  },
-  "probabilities": {
-    "chakra": 1,
-    "tricolor": 0
   }
 }
